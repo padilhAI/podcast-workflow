@@ -45,6 +45,7 @@ Search the formatted transcript for the requested topic/moment. Record:
 - End at a natural conclusion — a laugh, a summary statement, or a pause
 - Ideal clip length: 1-5 minutes for social media, up to 10 minutes for YouTube
 - Avoid cutting mid-sentence
+- Reels, TikTok and Shorts are the exception to "context first": the clip opens on one complete sentence that ends within 3 s (4 s is the hard limit), and the host's question or the setup comes after it. Check the final file with `python3 ~/Documents/IA/scripts/checar-abertura.py "<clip>"`; a clip reported as `REPROVADO` is recut before delivery.
 
 ### 2. Generate SRT subtitle files
 
