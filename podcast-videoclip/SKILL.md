@@ -16,8 +16,8 @@ Four-phase workflow: plan clips from transcript → verify timestamps → batch 
 
 ## Tools
 
-- **`clip-planner.html`** (`/Users/ppvfx/Documents/IA/podcast-workflow/tools/clip-planner.html`) — transcript analysis, clip selection, timestamp verification, audio alignment. Exports `clip_plan.json`.
-- **`clip-editor.html`** (`/Users/ppvfx/Documents/IA/podcast-workflow/tools/clip-editor.html`) — per-clip segment fine-tuning, subtitle alignment, preview. Used in Phase 2.
+- **`clip-planner.html`** (`/Users/ppvfx/Documents/IA/ferramentas/podcast/podcast-workflow/tools/clip-planner.html`) — transcript analysis, clip selection, timestamp verification, audio alignment. Exports `clip_plan.json`.
+- **`clip-editor.html`** (`/Users/ppvfx/Documents/IA/ferramentas/podcast/podcast-workflow/tools/clip-editor.html`) — per-clip segment fine-tuning, subtitle alignment, preview. Used in Phase 2.
 - **`render_clean.py`** — renders the clean clip from `clip_decisions.json` (concatenate keeps + speed + intro/outro).
 - **moviepy + PIL subtitle burn** — burns subtitles onto clean clip. Produces EN and/or ZH versions.
 
